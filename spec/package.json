@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "sqlite3": "^4.0.0"
+    "sqlite3": "^6.0.1"
   }
 }
